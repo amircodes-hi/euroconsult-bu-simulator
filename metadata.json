@@ -1,0 +1,6 @@
+{
+  "name": "EuroConsult — Business Unit P&L, Day-Rate & Consultant Utilization Simulator",
+  "description": "Boardroom-grade business unit P&L, day-rate, and consultant utilization simulator for European management consulting practices and PMO directors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
